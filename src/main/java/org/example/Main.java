@@ -31,7 +31,7 @@ public class Main {
         }
     }
 
-    static Set<String> extractVariables(String expression) {
+    public static Set<String> extractVariables(String expression) {
         Set<String> variables = new LinkedHashSet<>();
         Pattern pattern = Pattern.compile("[a-zA-Z_][a-zA-Z0-9_]*");
         Matcher matcher = pattern.matcher(expression);
